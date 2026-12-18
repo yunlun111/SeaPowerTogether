@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a problem with Sea Power Together
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please remove personal paths, emails and other private data from logs and screenshots before posting.
+  - type: input
+    id: game-version
+    attributes:
+      label: Sea Power version
+      placeholder: e.g. 0.9.3 Build 261116 Public Beta
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      placeholder: e.g. 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Single player
+        - Co-op host
+        - Co-op guest
+        - AI adjutant / autopilot
+        - Unattended scenario run
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant lines from BepInEx/LogOutput.log and spt-air.log / spt-autotest.log if applicable.
+      render: text
+    validations:
+      required: false
